@@ -1,0 +1,4 @@
+body { font-family: sans-serif; padding: 20px; }
+input, button { display: block; margin-bottom: 5px; padding: 8px; width: 220px; }
+#res { margin: 15px 0; font-weight: bold; }
+#chartContainer { margin-top: 20px; border: 1px solid #ccc; }
